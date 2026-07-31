@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Financeira</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <h1>Calculadora Financeira</h1>
+
+        <div class="card">
+
+            <h2>Série Uniforme Antecipada</h2>
+            <input id="va" class="dinheiro" placeholder="Valor à vista">
+            <input id="ia" placeholder="Taxa (%)">
+            <input id="na" placeholder="Parcelas">
+            <button onclick="serieAntecipada()">
+                Calcular
+            </button>
+
+            <div id="resAntecipada" class="resultado"></div>
+
+        </div>
+
+
+        <div class="card">
+            <h2>Série Uniforme Postecipada</h2>
+            <input id="vp" class="dinheiro" placeholder="Valor à vista">
+            <input id="ip" placeholder="Taxa (%)">
+            <input id="np" placeholder="Parcelas">
+            <button onclick="seriePostecipada()">
+                Calcular
+            </button>
+
+            <div id="resPostecipada" class="resultado"></div>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Desconto Racional</h2>
+            <input id="V" class="dinheiro" placeholder="Valor nominal">
+            <input id="i" placeholder="Taxa (%)">
+            <input id="n" placeholder="Meses">
+            <button onclick="calcularDesconto()">
+                Calcular
+            </button>
+
+            <div id="resDesconto" class="resultado"></div>
+
+        </div>
+
+
+        <div class="card">
+
+            <h2>Valor Nominal</h2>
+            <input id="D2" class="dinheiro" placeholder="Desconto">
+            <input id="i2" placeholder="Taxa (%)">
+            <input id="n2" placeholder="Meses">
+            <button onclick="valorNominal()">
+                Calcular
+            </button>
+
+            <div id="resValor" class="resultado"></div>
+
+        </div>
+
+
+        <div class="card">
+
+            <h2>Taxa de Juros</h2>
+            <input id="D3" class="dinheiro" placeholder="Desconto">
+            <input id="V3" class="dinheiro" placeholder="Valor nominal">
+            <input id="n3" placeholder="Meses">
+            <button onclick="taxaJuros()">
+                Calcular
+            </button>
+
+            <div id="resTaxa" class="resultado"></div>
+
+        </div>
+
+
+        <div class="card">
+
+            <h2>Período de Antecipação</h2>
+            <input id="D4" class="dinheiro" placeholder="Desconto">
+            <input id="V4" class="dinheiro" placeholder="Valor nominal">
+            <input id="i4" placeholder="Taxa (%)">
+            <button onclick="periodo()">
+                Calcular
+            </button>
+
+            <div id="resPeriodo" class="resultado"></div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
